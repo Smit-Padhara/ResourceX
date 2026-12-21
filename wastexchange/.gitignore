@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Build & Dist
+dist/
+**/dist/
+build/
+
+# Environment & Database Data
+.env
+*.env
+mongo_data/
+**/mongo_data/
+public/images/
+**/public/images/
+
+# System / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.vercel
+.env*

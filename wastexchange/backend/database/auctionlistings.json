@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "66d200000000000000000001",
+    "seller": "66d000000000000000000001",
+    "machineName": "Caterpillar 500kW Heavy Duty Industrial Diesel Generator Set",
+    "specifications": "3-Phase 415V 50Hz Caterpillar CAT C15 Engine, Soundproof Enclosure, Automatic Transfer Switch (ATS) included.",
+    "condition": "Like New",
+    "usageHours": 1250,
+    "reservePrice": 1850000,
+    "minBidIncrement": 25000,
+    "currentHighestBid": 1950000,
+    "status": "Active",
+    "createdAt": "2026-02-01T00:00:00.000Z"
+  }
+]

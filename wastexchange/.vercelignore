@@ -1,0 +1,14 @@
+.git
+**/node_modules
+**/dist
+**/build
+.env
+*.env
+ai-service
+backend/database
+backend/tests
+backend/test-*.js
+backend/verify-live-server.js
+backend/viewDatabase.js
+!backend/public/images
+!backend/public/images/**

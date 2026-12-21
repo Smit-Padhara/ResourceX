@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "66d100000000000000000001",
+    "seller": "66d000000000000000000001",
+    "title": "High-Grade Heavy Copper Wire Scrap (99.9% Pure)",
+    "wasteType": "Metals",
+    "quantity": 1500,
+    "unit": "kg",
+    "description": "Clean insulated and stripped high conductivity copper wires from plant electrical upgrade. Moisture free, 99.9% purity certified.",
+    "location": {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": "Plot 42, GIDC Vatva Industrial Area",
+      "lat": 22.9554,
+      "lng": 72.6318
+    },
+    "askingPrice": 720,
+    "openToOffers": true,
+    "status": "Active",
+    "viewsCount": 142,
+    "createdAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+    "_id": "66d100000000000000000002",
+    "seller": "66d000000000000000000001",
+    "title": "Industrial HDPE Plastic Drum Granules",
+    "wasteType": "Plastics",
+    "quantity": 3500,
+    "unit": "kg",
+    "description": "Washed and shredded High-Density Polyethylene from chemical container recycling. Melt flow rate 0.8g/10min.",
+    "location": {
+      "city": "Surat",
+      "state": "Gujarat",
+      "address": "Hazira Industrial Zone",
+      "lat": 21.1702,
+      "lng": 72.8311
+    },
+    "askingPrice": 85,
+    "openToOffers": true,
+    "status": "Active",
+    "viewsCount": 88,
+    "createdAt": "2026-02-18T00:00:00.000Z"
+  }
+]

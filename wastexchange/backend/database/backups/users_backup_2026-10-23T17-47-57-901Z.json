@@ -1,0 +1,598 @@
+[
+  {
+    "_id": "66d000000000000000000001",
+    "name": "Gujarat EcoSynthetics Ltd.",
+    "email": "seller@wastexchange.com",
+    "organization": "EcoSynthetics Chemicals & Polymers",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Verified",
+    "role": "user",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "+91 98250 11223",
+    "procurementPreferences": [
+      "Metals",
+      "Plastics",
+      "Chemicals"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "__v": 0,
+    "updatedAt": "2026-10-23T17:32:17.250Z",
+    "resetPasswordOtp": "3671670efeec2e562993d0a3f1dbbfb8941b18362d28ec0d3ee778968bc423b4",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc6a"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc6b"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc6c"
+      }
+    ]
+  },
+  {
+    "_id": "66d000000000000000000002",
+    "name": "GreenTech Recycling Solutions",
+    "email": "buyer@wastexchange.com",
+    "organization": "GreenTech Metals & Polymer Recycling",
+    "gstin": "24BBBCG5678B1Z2",
+    "gstVerificationStatus": "Verified",
+    "role": "user",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Surat, Gujarat",
+    "contactPhone": "+91 98980 44556",
+    "procurementPreferences": [
+      "Metals",
+      "Plastics",
+      "E-Waste"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-01-20T00:00:00.000Z",
+    "__v": 0,
+    "updatedAt": "2026-10-23T17:24:54.411Z",
+    "resetPasswordOtp": "591b567e1dc0b29f976c3fea95d5c0d309a0ebcf2da1c99f657b94e456c40336",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc6e"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc6f"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc70"
+      }
+    ]
+  },
+  {
+    "_id": "66d000000000000000000003",
+    "name": "System Super Admin",
+    "email": "admin@wastexchange.com",
+    "organization": "ResourceX Governance Authority",
+    "gstin": "24GOVXX0000A1Z0",
+    "gstVerificationStatus": "Verified",
+    "role": "Admin",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Gandhinagar, Gujarat",
+    "contactPhone": "+91 90000 00000",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "__v": 0,
+    "updatedAt": "2026-10-23T17:30:39.088Z",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc72"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc73"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc74"
+      }
+    ]
+  },
+  {
+    "_id": "66d000000000000000000004",
+    "name": "Apex Scrap & Metal Works",
+    "email": "apexmetal@example.com",
+    "organization": "Apex Industrial Recycling",
+    "gstin": "24CCCCG9012C1Z8",
+    "gstVerificationStatus": "Verified",
+    "role": "user",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Vadodara, Gujarat",
+    "contactPhone": "+91 97123 99887",
+    "procurementPreferences": [
+      "Metals",
+      "Rubber & Tyres"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-02-01T00:00:00.000Z",
+    "__v": 0,
+    "updatedAt": "2026-10-23T17:24:54.581Z",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc76"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc77"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc78"
+      }
+    ]
+  },
+  {
+    "_id": "66d000000000000000000005",
+    "name": "Sterling BioEnergy Corp",
+    "email": "sterling@example.com",
+    "organization": "Sterling Biofuels & Organic Recyclers",
+    "gstin": "24DDDCG3456D1Z1",
+    "gstVerificationStatus": "Verified",
+    "role": "user",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Rajkot, Gujarat",
+    "contactPhone": "+91 96555 12345",
+    "procurementPreferences": [
+      "Biomass & Organic",
+      "Chemicals & Liquids"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-02-10T00:00:00.000Z",
+    "__v": 0,
+    "updatedAt": "2026-10-23T17:24:54.685Z",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc7a"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc7b"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc7c"
+      }
+    ]
+  },
+  {
+    "_id": "6abfa1fb043530a1749a02ff",
+    "name": "Aryan Changela",
+    "email": "aryanchangela2204@gmail.com",
+    "organization": "Changela Eco Tech",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Verified",
+    "role": "user",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Gujarat, India",
+    "contactPhone": "+91 98765 43210",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-02T12:22:19.937Z",
+    "updatedAt": "2026-10-23T17:24:54.739Z",
+    "__v": 0,
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc7e"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc7f"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc80"
+      }
+    ]
+  },
+  {
+    "_id": "6abff3bc7074623cb2bba5de",
+    "name": "Idrish Malek",
+    "email": "mdidrishmalek@gmail.com",
+    "organization": "kismat Enterprise",
+    "gstin": "24AAERG1234A1Z5",
+    "gstVerificationStatus": "Verified",
+    "role": "user",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Veraval, Gujarat",
+    "contactPhone": "+91 98765 43210",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-02T18:11:08.779Z",
+    "updatedAt": "2026-10-23T17:24:54.764Z",
+    "__v": 0,
+    "passwordChangedAt": "2026-10-21T17:20:55.432Z",
+    "resetPasswordOtp": "84cfdbd492f10bc5322f2ae44ad3edf2147713c14cdfbae2ea771b38a8ca6514",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc82"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc83"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc84"
+      }
+    ]
+  },
+  {
+    "_id": "6adb91957ecd1977152cd49e",
+    "name": "Trader Alpha",
+    "email": "unified_trader_1792774548501@example.com",
+    "organization": "Alpha Trading House",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Surat, Gujarat",
+    "contactPhone": "+91 98765 00001",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-23T16:55:49.093Z",
+    "updatedAt": "2026-10-23T17:24:54.888Z",
+    "__v": 0,
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc86"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc87"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc88"
+      }
+    ]
+  },
+  {
+    "_id": "6adb91967ecd1977152cd4b7",
+    "name": "Trader Beta",
+    "email": "unified_trader_beta_1792774550042@example.com",
+    "organization": "Beta Recyclers",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "+91 98765 00002",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-23T16:55:50.154Z",
+    "updatedAt": "2026-10-23T17:24:54.990Z",
+    "__v": 0,
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9866e3b20442d2f4cc8a"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9866e3b20442d2f4cc8b"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9866e3b20442d2f4cc8c"
+      }
+    ]
+  },
+  {
+    "_id": "6adb91977ecd1977152cd4db",
+    "name": "Stranger User",
+    "email": "stranger_user_1792774551631@example.com",
+    "organization": "Stranger User Industrial Operations",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "+91 98765 43210",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-23T16:55:51.793Z",
+    "updatedAt": "2026-10-23T17:24:55.093Z",
+    "__v": 0,
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9867e3b20442d2f4cc8e"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9867e3b20442d2f4cc8f"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9867e3b20442d2f4cc90"
+      }
+    ]
+  },
+  {
+    "_id": "6adb920b797b5012500dbdb6",
+    "name": "Trader Alpha",
+    "email": "unified_trader_1792774667850@example.com",
+    "organization": "Alpha Trading House",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Surat, Gujarat",
+    "contactPhone": "+91 98765 00001",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-23T16:57:47.993Z",
+    "updatedAt": "2026-10-23T17:24:55.195Z",
+    "__v": 0,
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9867e3b20442d2f4cc92"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9867e3b20442d2f4cc93"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9867e3b20442d2f4cc94"
+      }
+    ]
+  },
+  {
+    "_id": "6adb920d797b5012500dbdd1",
+    "name": "Trader Beta",
+    "email": "unified_trader_beta_1792774669658@example.com",
+    "organization": "Beta Recyclers",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "+91 98765 00002",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-23T16:57:49.744Z",
+    "updatedAt": "2026-10-23T17:24:55.297Z",
+    "__v": 0,
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9867e3b20442d2f4cc96"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9867e3b20442d2f4cc97"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9867e3b20442d2f4cc98"
+      }
+    ]
+  },
+  {
+    "_id": "6adb9210797b5012500dbdf5",
+    "name": "Stranger User",
+    "email": "stranger_user_1792774672254@example.com",
+    "organization": "Stranger User Industrial Operations",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "+91 98765 43210",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-23T16:57:52.422Z",
+    "updatedAt": "2026-10-23T17:24:55.400Z",
+    "__v": 0,
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9867e3b20442d2f4cc9a"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9867e3b20442d2f4cc9b"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9867e3b20442d2f4cc9c"
+      }
+    ]
+  },
+  {
+    "_id": "6adb9a95f4e882fa93c04644",
+    "name": "Trader Alpha",
+    "email": "unified_trader_1792776853248@example.com",
+    "organization": "Alpha Trading House",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Surat, Gujarat",
+    "contactPhone": "+91 98765 00001",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9a95f4e882fa93c04645"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9a95f4e882fa93c04646"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9a95f4e882fa93c04647"
+      }
+    ],
+    "createdAt": "2026-10-23T17:34:13.551Z",
+    "updatedAt": "2026-10-23T17:34:13.551Z",
+    "__v": 0
+  },
+  {
+    "_id": "6adb9a96f4e882fa93c046a6",
+    "name": "Trader Beta",
+    "email": "unified_trader_beta_1792776854659@example.com",
+    "organization": "Beta Recyclers",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "+91 98765 00002",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9a96f4e882fa93c046a7"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9a96f4e882fa93c046a8"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9a96f4e882fa93c046a9"
+      }
+    ],
+    "createdAt": "2026-10-23T17:34:14.931Z",
+    "updatedAt": "2026-10-23T17:34:14.931Z",
+    "__v": 0
+  },
+  {
+    "_id": "6adb9a98f4e882fa93c046e5",
+    "name": "Stranger User",
+    "email": "stranger_user_1792776855837@example.com",
+    "organization": "Stranger User Industrial Operations",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "+91 98765 43210",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "securityQuestions": [
+      {
+        "questionId": "school_name",
+        "question": "What was the name of your first school?",
+        "_id": "6adb9a98f4e882fa93c046e6"
+      },
+      {
+        "questionId": "childhood_friend",
+        "question": "What was the name of your childhood best friend?",
+        "_id": "6adb9a98f4e882fa93c046e7"
+      },
+      {
+        "questionId": "birth_city",
+        "question": "What is the name of the city where you were born?",
+        "_id": "6adb9a98f4e882fa93c046e8"
+      }
+    ],
+    "createdAt": "2026-10-23T17:34:16.130Z",
+    "updatedAt": "2026-10-23T17:34:16.130Z",
+    "__v": 0
+  },
+  {
+    "_id": "6adb9b7951f309c57db23add",
+    "name": "Md.idrish Malek",
+    "email": "idrishmalek@gmail.com",
+    "organization": "kismat Enterprise",
+    "gstin": "24AAACG1234A1Z6",
+    "gstVerificationStatus": "Pending Verification",
+    "role": "user",
+    "isVerified": false,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "9727496733",
+    "procurementPreferences": [],
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "createdAt": "2026-10-23T17:38:01.837Z",
+    "updatedAt": "2026-10-23T17:38:01.837Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "66d000000000000000000001",
+    "name": "Gujarat EcoSynthetics Ltd.",
+    "email": "seller@wastexchange.com",
+    "organization": "EcoSynthetics Chemicals & Polymers",
+    "gstin": "24AAACG1234A1Z5",
+    "gstVerificationStatus": "Verified",
+    "role": "user",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Ahmedabad, Gujarat",
+    "contactPhone": "+91 98250 11223",
+    "createdAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "_id": "66d000000000000000000002",
+    "name": "GreenTech Recycling Solutions",
+    "email": "buyer@wastexchange.com",
+    "organization": "GreenTech Metals & Polymer Recycling",
+    "gstin": "24BBBCG5678B1Z2",
+    "gstVerificationStatus": "Verified",
+    "role": "user",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Surat, Gujarat",
+    "contactPhone": "+91 98980 44556",
+    "createdAt": "2026-01-20T00:00:00.000Z"
+  },
+  {
+    "_id": "66d000000000000000000003",
+    "name": "System Super Admin",
+    "email": "admin@wastexchange.com",
+    "organization": "ResourceX Governance Authority",
+    "gstin": "24GOVXX0000A1Z0",
+    "gstVerificationStatus": "Verified",
+    "role": "admin",
+    "isVerified": true,
+    "isSuspended": false,
+    "location": "Gandhinagar, Gujarat",
+    "contactPhone": "+91 90000 00000",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]
